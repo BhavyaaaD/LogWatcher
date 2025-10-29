@@ -1,0 +1,9 @@
+p {
+    margin: 2px
+}
+#console {
+    margin: 20px;
+    border: 5px solid #ccc;
+    background-color: beige;
+
+}
